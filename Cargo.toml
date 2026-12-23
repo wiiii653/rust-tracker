@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "A modern Fast Tracker 2 clone for Linux"
 authors = ["ognjen"]
-license-file = "LICENSE"
+license = "MIT"
 
 [dependencies]
 # Module data model & file format I/O (MOD/XM/S3M/IT)
